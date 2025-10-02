@@ -1,0 +1,34 @@
+*{
+    color: #9f9f9f;
+} 
+
+h3{
+    color: #000;
+}
+
+footer{
+}
+/* {} */
+.superior{
+    display: flex;
+    padding-left: 150px;
+}
+
+.inferior{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.inferior div ul{
+    display: flex;
+    color: red;
+}
+
+.inferior div ul li{
+    margin: 0 10px;
+}
+
+.links{
+    list-style-type: none;
+} 
